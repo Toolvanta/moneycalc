@@ -168,7 +168,7 @@ export function Tool() {
       `Rent split: ${formatRs(v(s.rent))} rent${result.billsTotal ? ` + ${formatRs(result.billsTotal)} bills` : ""}`,
       ...result.shares.map((p) => `${p.name} (${p.roomName}): rent ${formatRs(p.rent)}, bills ${formatRs(p.bills)}, total ${formatRs(p.total)}`),
       ...result.shares.map((p) => p.why),
-      "Worked out with Money Planner (moneycalc.netlify.app)",
+      "Worked out with Money Planner (toolvanta-moneycalc.netlify.app)",
     ].join("\n");
 
   const num = (label: string, key: keyof State, unit?: string, hint?: string) => (

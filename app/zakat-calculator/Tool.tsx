@@ -173,7 +173,7 @@ export function Tool() {
       `Nisab (${s.basis}, ${s.basis === "silver" ? s.nisabSilverTola : s.nisabGoldTola} tola): ${formatRs(result.nisab)}`,
       `Gold rate 24K per tola: ${s.goldRate || "-"}; silver per tola: ${s.silverRate || "-"}`,
       result.nisabMet ? `Zakat due: ${formatRs(result.zakatDue, 2)}` : "Below nisab: no Zakat due on these figures",
-      "Worked out with Money Planner (moneycalc.netlify.app). Confirm your case with a scholar.",
+      "Worked out with Money Planner (toolvanta-moneycalc.netlify.app). Confirm your case with a scholar.",
     ].join("\n");
 
   const amountField = (label: string, key: keyof State, hint?: string) => (

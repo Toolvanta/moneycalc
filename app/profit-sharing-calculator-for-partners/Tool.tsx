@@ -143,7 +143,7 @@ export function Tool() {
         (l) =>
           `${l.name}: ${s.isLoss ? `loss ${formatRs(l.lossShare)}` : `profit ${formatRs(l.profitShare)}`}${l.salary ? `, salary ${formatRs(l.salary)}` : ""}, drawings ${formatRs(l.drawings)}, net payable ${formatRs(l.netPayable)}, closing capital ${formatRs(l.closingCapital)}`,
       ),
-      "Worked out with Money Planner (moneycalc.netlify.app).",
+      "Worked out with Money Planner (toolvanta-moneycalc.netlify.app).",
     ].join("\n");
 
   const csvRows = () => [

@@ -113,7 +113,7 @@ export function Tool() {
         return `${h.label}${h.count > 1 ? ` x${h.count}` : ""}: ${fracText(h.share)} (${pct(toNumber(h.share))}) = ${formatRs(m?.total ?? 0)}${h.count > 1 ? `, ${formatRs(m?.perPerson ?? 0)} each` : ""}`;
       }),
       money.remainder !== 0 ? `Rounding remainder: ${formatRs(money.remainder, 2)}` : "",
-      "Worked out with Money Planner (moneycalc.netlify.app). Please confirm with a mufti.",
+      "Worked out with Money Planner (toolvanta-moneycalc.netlify.app). Please confirm with a mufti.",
     ]
       .filter(Boolean)
       .join("\n");

@@ -1,4 +1,4 @@
-# Money Planner (moneycalc.netlify.app)
+# Money Planner (toolvanta-moneycalc.netlify.app)
 
 Money Planner is a set of free household money tools for Pakistani families and anyone who budgets in rupees: bills, trips, weddings, savings goals, gold, Zakat and inheritance. Everything runs in the browser, so salary figures, family budgets and gold holdings never leave the device. This README is the build prompt: an AI agent given only this file should be able to finish the site to a high standard.
 
@@ -7,9 +7,9 @@ Money Planner is a set of free household money tools for Pakistani families and 
 | Item | Detail |
 |---|---|
 | Folder | `.` (repo root) |
-| Live URL | https://moneycalc.netlify.app |
+| Live URL | https://toolvanta-moneycalc.netlify.app |
 | Category | D. Money & Business |
-| Sister projects | Salary, HR and Work Tools (`apps/salarycalc`, salarycalc.netlify.app), Shop Calculators (`apps/shopcalc`, shopcalc.netlify.app) |
+| Sister projects | Salary, HR and Work Tools (`apps/salarycalc`, toolvanta-salarycalc.netlify.app), Shop Calculators (`apps/shopcalc`, toolvanta-shopcalc.netlify.app) |
 | Local dev port | 4185 (`npm run dev`, http://localhost:4185) |
 | Tools ready | 8 of 16 finished, 8 coming soon |
 | Audience 1: the household manager | Usually the person who keeps the monthly diary of expenses in a Lahore, Karachi or Faisalabad home. Works in PKR, thinks in lakh, pays LESCO or K-Electric bills, runs a committee (BC) with relatives and wants to know where the salary went by the 20th. |
@@ -20,7 +20,7 @@ Money Planner is a set of free household money tools for Pakistani families and 
 
 ## 2. Prompt for the AI agent
 
-You are building Money Planner, a free, browser-only website of household money tools at moneycalc.netlify.app. It is part of a monorepo of Next.js static-export sites on Netlify. The folder is `.` (repo root), and the shared packages are `@tools/ui`, `@tools/seo` and `@tools/core`.
+You are building Money Planner, a free, browser-only website of household money tools at toolvanta-moneycalc.netlify.app. It is part of a monorepo of Next.js static-export sites on Netlify. The folder is `.` (repo root), and the shared packages are `@tools/ui`, `@tools/seo` and `@tools/core`.
 
 **Product goal.** Give Pakistani families one trustworthy place to plan household money: estimate the electricity bill, run a monthly budget, plan a wedding or trip, split bills fairly, save towards a goal, value gold in tola, work out Zakat and see Islamic inheritance shares. Results must be correct, explained, printable and easy to share on WhatsApp.
 
@@ -784,4 +784,4 @@ Lengths are counted in characters including spaces.
 - [ ] Lighthouse 95 or more in all four categories on home and three tool pages, mobile.
 - [ ] Legal pages (privacy, cookies, terms, disclaimer with money and religious-content notes), about, contact, sponsors and the sponsor list on every tool page.
 - [ ] Two blog posts published with verified facts.
-- [ ] Deployed to https://moneycalc.netlify.app with Search Console and Bing verified.
+- [ ] Deployed to https://toolvanta-moneycalc.netlify.app with Search Console and Bing verified.

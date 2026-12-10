@@ -7,7 +7,7 @@ export const site: SiteConfig = {
   tagline: "Plan every rupee of family life, from the light bill to the wedding, privately in your browser.",
   description:
     "Free household money tools for Pakistani families: budget, bills, wedding and trip planning, Zakat, gold in tola and savings goals. Private, in browser.",
-  url: "https://moneycalc.netlify.app",
+  url: "https://toolvanta-moneycalc.netlify.app",
   theme: { accent: "#047857", accent2: "#7C5A0B", ink: "#1C2B24" },
   layout: "stacked",
   navGroups: [

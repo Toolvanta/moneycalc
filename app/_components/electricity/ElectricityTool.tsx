@@ -198,7 +198,7 @@ export function ElectricityTool() {
       `Total payable: ${formatRs(bill.payable)}`,
       next ? `${next.unitsMore} more units moves you to the next slab: about ${formatRs(next.extra)} more` : "",
       s.verifiedId ? "" : "Rates typed from my own bill.",
-      "Estimated with Money Planner (moneycalc.netlify.app)",
+      "Estimated with Money Planner (toolvanta-moneycalc.netlify.app)",
     ]
       .filter(Boolean)
       .join("\n");

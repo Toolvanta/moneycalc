@@ -121,7 +121,7 @@ export function Tool() {
         if (r.errors.length) return `${p.label}: ${r.errors[0]}`;
         return `${p.label}: total ${formatRs(r.totalPaid)}, extra over cash ${formatRs(r.extraOverCash)}, about ${pct(r.effectiveAnnualPct)} a year${i === best ? " (cheapest)" : ""}`;
       }),
-      "Worked out with Money Planner (moneycalc.netlify.app)",
+      "Worked out with Money Planner (toolvanta-moneycalc.netlify.app)",
     ].join("\n");
 
   const field = (i: number, label: string, key: keyof PlanText, unit?: string) => (
