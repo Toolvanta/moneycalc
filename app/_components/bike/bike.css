@@ -1,0 +1,26 @@
+/* Bike installment calculator: plans side by side and the total-paid bars. */
+.bk-plans {
+  display: grid;
+  gap: 16px;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+}
+.bk-plans .mp-grid {
+  grid-template-columns: 1fr;
+}
+.bk-bars {
+  display: grid;
+  gap: 8px;
+  margin-top: 16px;
+}
+.bk-bar-row {
+  display: grid;
+  grid-template-columns: minmax(80px, 30%) 1fr;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.9rem;
+}
+.bk-bar-row > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}

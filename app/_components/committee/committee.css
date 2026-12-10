@@ -1,0 +1,16 @@
+/* Committee (BC) tracker: highlight the selected month column in the payment sheet. */
+.bc-sheet .bc-now {
+  background: color-mix(in srgb, var(--tk-brand) 9%, var(--tk-surface));
+}
+.bc-sheet td input[type="checkbox"] {
+  width: 20px;
+  height: 20px;
+  accent-color: var(--tk-brand);
+}
+.bc-sheet td {
+  text-align: center;
+}
+.bc-sheet td:first-child,
+.bc-sheet th:first-child {
+  text-align: start;
+}

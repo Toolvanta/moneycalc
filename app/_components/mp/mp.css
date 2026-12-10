@@ -1,0 +1,208 @@
+/* Money Planner tool pieces: stacked panels, the coin edge, stamped result figures. */
+.mp-tool {
+  display: grid;
+  gap: 16px;
+}
+.mp-panel {
+  background: var(--tk-surface);
+  border: 1px solid var(--tk-border);
+  border-radius: 10px;
+  padding: 16px;
+}
+.mp-panel > h2,
+.mp-panel > h3 {
+  margin: 0 0 8px;
+  font-size: 1.15rem;
+}
+.mp-panel.is-result {
+  border-inline-start: 4px solid var(--tk-brand);
+}
+.mp-grid {
+  display: grid;
+  gap: 8px 16px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr));
+  align-items: end;
+}
+.mp-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.mp-coin {
+  height: 6px;
+  margin: 0 0 16px;
+  background: repeating-linear-gradient(90deg, var(--tk-accent-2, #7c5a0b) 0 1px, transparent 1px 4px);
+  opacity: 0.85;
+  animation: mp-shimmer 300ms ease-out 1;
+}
+@keyframes mp-shimmer {
+  from {
+    opacity: 0.3;
+    background-position-x: -12px;
+  }
+  to {
+    opacity: 0.85;
+    background-position-x: 0;
+  }
+}
+.mp-headline-label {
+  margin: 0;
+  color: var(--tk-muted);
+  font-size: 0.95rem;
+}
+.mp-figure {
+  margin: 0;
+  font-family: var(--tk-display);
+  font-size: clamp(2rem, 6vw, 2.75rem);
+  line-height: 1.15;
+  color: var(--tk-figure, var(--tk-brand));
+  font-variant-numeric: tabular-nums;
+  overflow-wrap: anywhere;
+}
+.mp-headline.is-ok .mp-figure {
+  color: var(--tk-success);
+}
+.mp-headline.is-warn .mp-figure {
+  color: var(--tk-warning, #9a3412);
+}
+.mp-headline.is-bad .mp-figure {
+  color: var(--tk-danger);
+}
+.mp-headline-sub {
+  margin-top: 4px;
+  color: var(--tk-muted);
+}
+.mp-example {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border: 1px dashed var(--tk-border);
+  border-radius: 8px;
+  font-size: 0.92rem;
+}
+.mp-export {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+}
+.mp-export-done {
+  color: var(--tk-success);
+  font-size: 0.9rem;
+}
+.mp-note {
+  margin: 8px 0 0;
+  padding: 8px 12px;
+  border-inline-start: 3px solid var(--tk-accent-2, #7c5a0b);
+  background: color-mix(in srgb, var(--tk-accent-2, #7c5a0b) 7%, transparent);
+  border-radius: 4px;
+  font-size: 0.92rem;
+}
+.mp-note.is-warn {
+  border-color: var(--tk-warning, #9a3412);
+  background: color-mix(in srgb, var(--tk-warning, #9a3412) 8%, transparent);
+}
+.mp-err {
+  margin: 4px 0 0;
+  color: var(--tk-danger);
+  font-size: 0.92rem;
+}
+.mp-ok {
+  color: var(--tk-success);
+}
+.mp-adv > summary {
+  cursor: pointer;
+  font-weight: 600;
+  padding: 4px 0;
+}
+.mp-adv[open] > summary {
+  margin-bottom: 8px;
+}
+.mp-table-wrap {
+  overflow-x: auto;
+  border: 1px solid var(--tk-border);
+  border-radius: 8px;
+}
+.mp-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-variant-numeric: tabular-nums;
+  font-size: 0.95rem;
+}
+.mp-table th,
+.mp-table td {
+  padding: 8px;
+  border-bottom: 1px solid var(--tk-border);
+  text-align: start;
+  white-space: nowrap;
+}
+.mp-table td.num,
+.mp-table th.num {
+  text-align: end;
+}
+.mp-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+.mp-table tfoot td {
+  font-weight: 600;
+  border-top: 2px solid var(--tk-border);
+}
+.mp-table th:first-child,
+.mp-table td:first-child {
+  position: sticky;
+  inset-inline-start: 0;
+  background: var(--tk-surface);
+}
+.mp-list {
+  display: grid;
+  gap: 8px;
+}
+.mp-item {
+  display: grid;
+  gap: 8px;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 140px), 1fr));
+  align-items: end;
+  padding: 8px;
+  border: 1px solid var(--tk-border);
+  border-radius: 8px;
+}
+.mp-bar {
+  height: 10px;
+  border-radius: 5px;
+  background: var(--tk-brand);
+  min-width: 2px;
+}
+.mp-check {
+  display: inline-flex;
+  gap: 8px;
+  align-items: center;
+  min-height: 24px;
+}
+.mp-check input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--tk-brand);
+}
+.mp-ltr {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+@media (prefers-reduced-motion: reduce) {
+  .mp-coin {
+    animation: none;
+  }
+}
+@media print {
+  .mp-export,
+  .mp-example,
+  .mp-noprint {
+    display: none !important;
+  }
+  .mp-panel {
+    break-inside: avoid;
+  }
+}

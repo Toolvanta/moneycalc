@@ -1,0 +1,31 @@
+{
+  "title": "Rent Split Calculator by Room - Money Planner",
+  "description": "Split rent fairly by room size, attached bath and other features, then share utilities. Copy a WhatsApp summary for flatmates. Free, runs in browser.",
+  "h1": "Rent Split Calculator by Room Size",
+  "intro": "Enter the rent and each room's size and features to get a fair share per person. Bills can be split equally or by person. The reasoning is shown so nobody feels cheated.",
+  "steps": [
+    { "title": "Enter rent and bills", "text": "Type the monthly rent, then add shared bills such as electricity, gas, internet or the maid. Each bill can be split among everyone or only the people who use it." },
+    { "title": "Add rooms with sizes", "text": "Measure each bedroom in feet or metres, or type the area in square feet. Tick an attached bath, a balcony or an A/C, and put each person in their room." },
+    { "title": "Adjust the weights", "text": "By default 60% of the rent follows room size, 20% follows features and 20% is split equally for the kitchen and lounge. Change them so they still add up to 100%." },
+    { "title": "Copy the summary", "text": "Each person's rent, bills and total appear with a plain sentence explaining why. Copy it to the flat's WhatsApp group, print it or share a link." }
+  ],
+  "faqs": [
+    { "q": "Is splitting by room size fair?", "a": "It is fairer than an equal split when rooms differ a lot, because the person in the 16 x 14 ft master bedroom gets more private space than the person in an 11 x 10 ft room. Keeping part of the rent equal recognises that everyone uses the kitchen, lounge and stairs the same way." },
+    { "q": "How do I value an attached bathroom?", "a": "Each feature gets points (1 by default) and the features weight is shared by points. If your flat feels an attached bath is worth more than a balcony, give it 2 points and the balcony 1. The table shows exactly how much each feature added." },
+    { "q": "What if someone moves in mid-month?", "a": "Enter the day they moved in. They pay for the days they stayed, for example 15 of 30 days, and the people who were there all month cover the gap in proportion to their own shares, so the landlord still gets the full rent." },
+    { "q": "Should the deposit be split the same way?", "a": "Many flatmates split the security deposit by the same shares as the rent, since the bigger room holds more of the flat's value. The calculator shows that split. If you agreed on equal deposits, settle that between you." }
+  ],
+  "about": [
+    { "h2": "The formula" },
+    { "p": [
+      "Each person's rent = rent x (size weight x their room's share of the total floor area + feature weight x their room's share of feature points) divided by the people in that room, plus rent x equal weight divided by everyone.",
+      "Rooms are measured in square feet. Sizes in metres are converted at 1 square metre = 10.7639 square feet, so a flat measured partly in feet and partly in metres still adds up correctly. Empty rooms are left out of the split.",
+      "Rounding to the nearest Rs 100 makes WhatsApp transfers easier. Whatever is left over after rounding goes to the person you choose, so the total always equals the rent."
+    ] },
+    { "h3": "A worked example" },
+    { "p": [
+      "Rent is Rs 60,000 with the default weights. Ali has a 15 x 14 ft master with an attached bath and an A/C (210 sq ft, 2 points). Sara has a 10 x 9 ft room (90 sq ft, no features). The size part is Rs 36,000, shared 210 to 90: Rs 25,200 and Rs 10,800. The feature part of Rs 12,000 goes to Ali. The equal part of Rs 12,000 is Rs 6,000 each. Ali pays Rs 43,200 and Sara pays Rs 16,800.",
+      "Splitting a trip or dinner rather than a flat? Use the [trip bill splitter](/trip-bill-splitter/). To fit your share into a monthly plan, add it to the [monthly household budget planner](/monthly-household-budget-planner/)."
+    ] }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "title": "Zakat Calculator Pakistan (Tola) - Money Planner",
+  "description": "Work out Zakat on gold, silver, cash and business stock in tola or grams, check the nisab with today's rate and print a record. Free, private, in browser.",
+  "h1": "Zakat Calculator",
+  "intro": "Enter your gold, silver, cash and business stock with today's rates to see if Zakat is due and how much. The nisab basis and its source are shown. Nothing is saved unless you ask.",
+  "steps": [
+    { "title": "Enter gold and silver weight", "text": "Add each piece of jewellery in tola or grams with its karat. A 22K set is valued from the 24K rate by 22/24. You can import the list you made in the gold calculator." },
+    { "title": "Add cash, savings and stock", "text": "Type cash at home, every bank balance, money you lent that will come back, shares and funds at market value, and shop stock at today's sale value." },
+    { "title": "Deduct debts due now", "text": "Enter loans, unpaid bills and instalments that are due now. Ask your scholar which debts your school lets you deduct." },
+    { "title": "Enter today's rates and read the result", "text": "Type the gold and silver rate per tola from your jeweller and pick the nisab basis. The result shows whether Zakat is due, the amount and a breakdown you can print." }
+  ],
+  "faqs": [
+    { "q": "What is the nisab?", "a": "The nisab is the minimum wealth on which Zakat becomes due once a lunar year has passed. Pakistani fatwas usually give it as 7.5 tola of gold or 52.5 tola of silver. This site has not yet had these weights confirmed by a Darul Ifta, so it shows them as unverified and lets you change them. Multiply the weight by today's rate to get the nisab in rupees." },
+    { "q": "Is Zakat due on jewellery I wear?", "a": "Scholars differ. The Hanafi position commonly taught in Pakistan counts gold and silver jewellery whether it is worn or not, while other schools exempt jewellery in normal personal use. The calculator counts whatever you enter, so leave out items your scholar says are exempt." },
+    { "q": "Do I deduct loans?", "a": "Debts that are due now, such as a loan instalment, an unpaid bill or money you must repay this year, are commonly deducted before checking the nisab. Long-term loans are treated differently by different scholars. Enter only the amount your scholar says to deduct." },
+    { "q": "Which rate should I use?", "a": "Use the rate on the day your Zakat year completes. Many families use the buying rate a jeweller quotes for 24K gold per tola, then let the calculator value 22K or 21K pieces by karat. Write down the date with the rate so your record is complete." },
+    { "q": "Does the bank deduct Zakat already?", "a": "Banks in Pakistan deduct Zakat on certain savings accounts on the first of Ramadan under rules published by the government. If the bank has already deducted Zakat on a balance, ask your scholar how to count it. The exemption declaration process should be checked against the current official Zakat and Ushr notification." }
+  ],
+  "about": [
+    { "h2": "How the calculation works" },
+    { "p": [
+      "The calculator adds up gold, silver, cash, bank balances, foreign currency, money lent, business stock and investments, then subtracts the debts you enter as due now. That is your net zakatable wealth.",
+      "Gold is valued as tola x (karat / 24) x the 24K rate per tola. Silver is valued as tola x the silver rate. Grams are converted at 1 tola = 11.6638038 g.",
+      "The nisab in rupees is the nisab weight x today's rate for the basis you choose. If your net wealth is at or above it, Zakat due is one fortieth (2.5%) of the net figure."
+    ] },
+    { "h3": "Sources and status" },
+    { "list": [
+      "Rate of one fortieth: agreed across the schools, from the hadith on Zakat in Sahih al-Bukhari.",
+      "Nisab weights of 7.5 tola gold and 52.5 tola silver: the figures commonly cited in Pakistan, shown as not yet verified by the site owner. Confirm with a recognised Darul Ifta or the Council of Islamic Ideology.",
+      "Bank deduction on 1 Ramadan: under the Zakat and Ushr rules. Check the current official notification for exemptions."
+    ] },
+    { "p": [
+      "This page is arithmetic help. It does not give rulings. For jewellery in use, long-term debts and business assets, ask a scholar about your own case.",
+      "To value pieces by weight first, use the [gold price per tola calculator](/gold-price-per-tola-calculator/). To set money aside each month for Zakat, add a line in the [monthly household budget planner](/monthly-household-budget-planner/)."
+    ] }
+  ]
+}

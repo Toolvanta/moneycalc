@@ -1,16 +1,27 @@
 import { pageMetadata } from "#shared/seo";
 import { ToolPage } from "#shared/ui";
 import { site } from "../../site.config";
+import { Prose } from "../_components/mp/Prose";
+import type { ToolCopy } from "../../content/types";
+import en from "../../messages/en/committee-bc-tracker.json";
+import { Tool } from "./Tool";
 
 const SLUG = "committee-bc-tracker";
-export const metadata = pageMetadata(site, SLUG);
+const copy: ToolCopy = en;
+export const metadata = pageMetadata(site, SLUG, { title: copy.title, description: copy.description });
 
 export default function Page() {
   return (
-    <ToolPage site={site} slug={SLUG}>
-      <p className="tk-muted">
-        Coming soon. Build this tool in app/committee-bc-tracker/page.tsx, then set ready: true for it in site.config.ts.
-      </p>
+    <ToolPage
+      site={site}
+      slug={SLUG}
+      titleOverride={copy.h1}
+      introOverride={copy.intro}
+      steps={copy.steps}
+      faqs={copy.faqs}
+      about={<Prose blocks={copy.about} />}
+    >
+      <Tool />
     </ToolPage>
   );
 }

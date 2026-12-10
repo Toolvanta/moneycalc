@@ -9,6 +9,10 @@ export type ToolLink = {
   description: string;
   /** SEO keywords for metadata. */
   keywords?: string[];
+  /** Full <title> (60 characters or fewer, brand last). */
+  title?: string;
+  /** One-line result shown in the home tool rows, e.g. "Find your monthly saving". */
+  tagline?: string;
   /** Optional custom H1 heading (defaults to `name`). */
   h1?: string;
   /** Optional custom intro paragraph (defaults to `description`). */
@@ -172,8 +176,7 @@ export function pageMetadata(
   },
 ): Metadata {
   const tool = site.tools.find((t) => t.slug === slug);
-  const sep = site.extendedPages ? " - " : " – ";
-  const defaultTitle = tool && slug ? `${tool.name}${sep}${site.name}` : `${site.name}${sep}${site.tagline}`;
+  const defaultTitle = tool?.title ?? (tool && slug ? `${tool.name} - ${site.name}` : `${site.name} - ${site.tagline}`);
   const title = opts?.title ?? defaultTitle;
   const description = opts?.description ?? tool?.description ?? site.description;
   const locale = opts?.locale;

@@ -1,0 +1,31 @@
+{
+  "title": "Bike Installment Calculator Pakistan - Money Planner",
+  "description": "Compare bike instalment plans by down payment, monthly instalment and months. See the extra you pay over cash and the real yearly rate. Free and private.",
+  "h1": "Bike Installment Calculator",
+  "intro": "Enter the cash price and the dealer's plan to see the total you will pay and the extra over cash. Compare up to three plans side by side. The real yearly rate is worked out from your numbers.",
+  "steps": [
+    { "title": "Enter the cash price", "text": "Type the price the dealer would take in cash today, from the same showroom or a printed price list, so the comparison is fair." },
+    { "title": "Enter each plan's down payment, instalment and months", "text": "Add the down payment as rupees or a percent, the monthly instalment and the number of months. Open the extra section for processing fee, registration, insurance or a bigger last payment." },
+    { "title": "Compare totals and rates", "text": "The table shows the total paid, the extra over cash, the flat markup and the real yearly rate for each plan. The cheapest plan is marked." },
+    { "title": "Print the comparison", "text": "Print or copy the comparison before you visit the dealer again, or download the month-by-month schedule as a CSV file." }
+  ],
+  "faqs": [
+    { "q": "How much extra do I pay on instalments?", "a": "Add the down payment, every instalment, any last-month payment and the one-time charges, then subtract the cash price. For example, a Rs 150,000 bike with Rs 30,000 down and 12 instalments of Rs 11,000 costs Rs 162,000 in total, which is Rs 12,000 over cash." },
+    { "q": "What is the real yearly rate?", "a": "It is the yearly interest rate that would turn the amount you borrowed into the payments you make, worked out from the monthly cash flows (the internal rate of return) and compounded over 12 months. In the example above, a flat 10% markup over a year works out to about 19.5% a year, because you pay the loan back month by month while the markup is charged on the full amount." },
+    { "q": "Is a longer plan better?", "a": "A longer plan lowers the monthly instalment but usually raises the total you pay. Compare the total paid and the real yearly rate rather than the instalment alone, and make sure the instalment fits your monthly budget." },
+    { "q": "Should I save and buy cash instead?", "a": "Open the schedule section to see how many months it would take to save the cash price if you put the same instalment aside each month. If you can wait that long, you keep the extra you would have paid the dealer." }
+  ],
+  "about": [
+    { "h2": "How the numbers are worked out" },
+    { "p": [
+      "Total paid = down payment + instalment x months + any extra with the last instalment + one-time charges. Extra over cash = total paid minus the cash price.",
+      "The flat markup is the extra over cash divided by the amount financed (cash price minus down payment). Dealers often quote this figure, but it hides the fact that you repay part of the loan every month.",
+      "The real yearly rate comes from your cash flows. At purchase you receive credit equal to the cash price minus the down payment and minus one-time charges paid upfront. You then pay the instalments each month. The monthly rate that balances the two is found by a numeric search, then annualised as (1 + monthly rate)^12 - 1."
+    ] },
+    { "h3": "What this page does not include" },
+    { "p": [
+      "No bike prices, markups or bank rates are built in, because they change often and differ by dealer and city. Every number comes from the quote you type. Islamic financing plans can be compared the same way using the rental or instalment amounts in the offer.",
+      "To see how a monthly instalment fits your household, add it to the [monthly household budget planner](/monthly-household-budget-planner/). To save for the bike instead, use the [savings goal planner](/savings-goal-planner/) or a [committee (BC)](/committee-bc-tracker/) with friends."
+    ] }
+  ]
+}

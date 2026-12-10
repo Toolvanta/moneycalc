@@ -1,0 +1,31 @@
+{
+  "title": "Cheque Amount in Words (PKR, Urdu) - Money Planner",
+  "description": "Turn any rupee amount into words for a cheque, in English with lakh and crore or in Urdu. Copy it or print a preview. Free and runs in your browser.",
+  "h1": "Cheque Amount in Words",
+  "intro": "Type an amount to see it written in words the way Pakistani banks expect. Choose lakh and crore or million style. Urdu words are shown too.",
+  "steps": [
+    { "title": "Type the amount", "text": "Enter the figure as you would write it in the box on the cheque, for example 1,25,000 or 1250.50. Commas, spaces and Urdu digits are all read correctly." },
+    { "title": "Choose the style and \"Only\"", "text": "Pick lakh and crore (the usual Pakistani style) or million and billion, Title or UPPER case, the currency word and how paisa are written. Tick \"Only\" to close the line." },
+    { "title": "Copy the words", "text": "Copy the English line, the Urdu line or the grouped number with one tap, then write it on the cheque or paste it into a payment form." },
+    { "title": "Print the preview if needed", "text": "Add the payee and date to see a cheque-style preview with the date in DD-MM-YYYY, then print it as a guide for writing the real cheque." }
+  ],
+  "faqs": [
+    { "q": "How do I write 1,25,000 in words?", "a": "In the lakh style used on Pakistani cheques it is \"Rupees One Lakh Twenty-Five Thousand Only\". In the international style the same amount is \"One Hundred Twenty-Five Thousand\". In Urdu it reads ایک لاکھ پچیس ہزار روپے." },
+    { "q": "Should I write \"Only\" at the end?", "a": "Yes, most banks ask for it. \"Only\" closes the line so nobody can add words after the amount. Draw a line through any empty space left on the cheque as well." },
+    { "q": "How are paisa written?", "a": "You can write them in words (\"and Fifty Paisa\") or as a fraction (\"and 50/100\"). Many people leave paisa out when the amount is whole rupees. Check what your bank prefers, and make sure the words match the figure in the box." },
+    { "q": "How do I write the amount in Urdu?", "a": "Urdu numbers from one to ninety-nine each have their own word, so they cannot be built from tens and units the way English numbers are. The tool writes the Urdu words with سو، ہزار، لاکھ، کروڑ and ارب and ends with روپے. The Urdu word list is waiting for review by a native Urdu writer, so check the spelling before you use it on a cheque." }
+  ],
+  "about": [
+    { "h2": "How the words are built" },
+    { "p": [
+      "The amount is split the Pakistani way: crore (1,00,00,000), lakh (1,00,000), thousand and hundred. Each group is written in words, so 10,00,000 becomes \"Ten Lakh\" and 2,50,00,000 becomes \"Two Crore Fifty Lakh\".",
+      "In the international style the split is billion, million and thousand instead. Both styles leave out the word \"and\" between hundreds and tens, which is how most Pakistani cheques are written.",
+      "The tool reads the digits as text, so paisa are never lost to rounding. More than two decimal places, negative amounts and anything above 99,99,99,99,999.99 are refused with a message."
+    ] },
+    { "h3": "Urdu words" },
+    { "p": [
+      "Every Urdu number from صفر to ننانوے is stored in a list because each one is spelt differently. That list follows common Pakistani spelling but has not yet been checked by a native Urdu writer, as the site requires before launch. If you spot a mistake, please report it from the contact page.",
+      "Planning a payment for a committee or the month's bills? Track it in the [committee (BC) tracker](/committee-bc-tracker/) or the [monthly household budget planner](/monthly-household-budget-planner/)."
+    ] }
+  ]
+}

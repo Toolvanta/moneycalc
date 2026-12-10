@@ -1,0 +1,30 @@
+{
+  "title": "Committee (BC) Tracker Online - Money Planner",
+  "description": "Track a committee or BC: who has paid each month, whose turn it is and what is still due. Send WhatsApp reminders and print the sheet. Free and private.",
+  "h1": "Committee (BC) Tracker",
+  "intro": "Set up members, the monthly amount and the payout order. Tick payments each month and see who receives next. Everything stays on your phone.",
+  "steps": [
+    { "title": "Add members and amount", "text": "Name the committee, enter the monthly amount per share and the start month, then add every member. A member can hold a full share or a half share." },
+    { "title": "Set or draw the payout order", "text": "Arrange the order by hand, follow members' requests, or run a draw. The draw shows its seed so anyone can repeat it and see the same order." },
+    { "title": "Tick payments monthly", "text": "Tick each member as their money comes in. The sheet shows what has been collected, who is still to pay and who receives the pot this month." },
+    { "title": "Send reminders", "text": "Open a ready WhatsApp message for anyone who has not paid, print the sheet for the family or office, and download a backup file." }
+  ],
+  "faqs": [
+    { "q": "How does a committee work?", "a": "Each member pays the same amount every month, and each month one member takes the whole pot. With 10 members paying Rs 10,000, the pot is Rs 1,00,000 and the committee runs for 10 months, so everyone pays in Rs 1,00,000 and receives Rs 1,00,000 once. There is no interest; the benefit is getting a lump sum early or being made to save." },
+    { "q": "How do I draw the order fairly?", "a": "Use the draw button. It makes a random seed with your browser's secure random generator and shuffles the members from that seed. Share the seed in the group: anyone who types the same seed and the same member list gets the same order, so nobody can say the draw was arranged." },
+    { "q": "Can a member take half a share?", "a": "Yes. A half-share member pays half the monthly amount and receives half the pot. Two half-share members are paired in the payout order and receive in the same month, so half shares must come in pairs." },
+    { "q": "What if someone leaves?", "a": "Mark the member as leaving from a month. The tracker stops expecting payments from them after that and shows a settlement: what they paid in minus what they received. A positive figure is owed to them, a negative figure is owed by them. Their history stays on the sheet." }
+  ],
+  "about": [
+    { "h2": "How the sheet is worked out" },
+    { "p": [
+      "The pot each month is the amount per share x the total number of shares. The committee runs one month per share, so a committee of 20 members where 8 hold half shares runs 16 months.",
+      "Each month the tracker compares the payments you have ticked with what each member owes (amount per share x their shares). It lists who is still to pay and how much is outstanding, and it warns you if the payout is going to someone who has not paid every month up to their turn."
+    ] },
+    { "h3": "Who carries the risk" },
+    { "p": [
+      "The organiser holds the money and carries the risk if a member stops paying after taking the pot. This site only keeps the sheet. It holds no money, and it keeps no copy of your committee: names, phone numbers and ticks stay in this browser's local storage. Download a backup file now and then, because clearing the browser removes the data.",
+      "Saving for something bigger alongside the committee? Compare with the [savings goal planner](/savings-goal-planner/), or add your monthly instalment to the [monthly household budget planner](/monthly-household-budget-planner/)."
+    ] }
+  ]
+}

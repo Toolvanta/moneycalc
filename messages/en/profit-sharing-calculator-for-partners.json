@@ -1,0 +1,31 @@
+{
+  "title": "Partnership Profit Sharing Calculator - Money Planner",
+  "description": "Split business profit between partners by capital, time and work, with loss shared by capital. Print a statement for each partner. Free and private.",
+  "h1": "Profit-Sharing Calculator for Partners",
+  "intro": "List partners, their capital and who works in the business, then enter the profit. Each partner's share and drawings are shown. Losses follow the capital ratio.",
+  "steps": [
+    { "title": "Add partners and capital", "text": "Enter each partner's name, the capital they put in, what they took out each month and whether they work in the business. A loan to the business goes in its own box so it stays outside capital." },
+    { "title": "Choose the profit ratio", "text": "Split profit by capital, by the custom percents in your agreement, or by capital plus a share set aside for working partners. Pick mudarabah when one partner invests and the other only works." },
+    { "title": "Enter the profit or loss", "text": "Type the period's result before any management salary and say whether it was a profit or a loss. Tick the months option if a partner joined part way." },
+    { "title": "Print the statements", "text": "Read each partner's profit, loss, drawings, net payable and closing capital, then print the page or download the CSV for your records." }
+  ],
+  "faqs": [
+    { "q": "How is profit shared in a partnership?", "a": "Profit follows whatever ratio the partners agreed: often the capital ratio, sometimes fixed percents, and often an extra share for the partner who runs the business. The calculator supports all three and shows the percent each partner ended up with." },
+    { "q": "Who bears a loss?", "a": "In the rule commonly taught for Islamic partnership, a loss is shared in proportion to capital, whatever the profit ratio was. In mudarabah the investor bears the financial loss and the working partner loses the effort. Both rules are shown here as awaiting a scholar's review, so check your agreement with one." },
+    { "q": "How does a working partner get paid?", "a": "Either through a larger profit share, or through a monthly management salary that is paid before the profit is split, if your agreement allows it. This calculator pays salaries only in a profit period and leaves them out of mudarabah, where the worker is paid through the profit share." },
+    { "q": "What is the difference between mudarabah and musharakah?", "a": "In musharakah every partner puts in capital and may also work; profit follows the agreed ratio and loss follows capital. In mudarabah one side provides all the capital and the other provides the work; profit is split by the agreed percent and the capital provider carries any financial loss. The State Bank of Pakistan publishes Islamic banking guidance on both." }
+  ],
+  "about": [
+    { "h2": "How the statements are worked out" },
+    { "p": [
+      "Management salaries for working partners are taken from the profit first. What is left is split by the ratio you choose. With capital plus a working share, the working share is divided equally between the partners who work and the rest follows capital.",
+      "With the months option on, each partner's weight is capital x months invested, so a partner who joined half way through the year counts for half. Drawings are the monthly drawing x the months in the period.",
+      "Net payable is salary plus profit share minus drawings. Closing capital is opening capital minus any loss share, minus drawings that went beyond what the partner earned. Interest-free loans from a partner are listed on their own line: they earn no profit, bear no loss and are repaid as agreed."
+    ] },
+    { "h3": "Sources and status" },
+    { "p": [
+      "The loss-by-capital rule and the mudarabah and musharakah treatments follow what is commonly taught in Islamic commercial law. They are marked as not yet verified by the site owner until a scholar has reviewed them and they have been checked against the State Bank of Pakistan's Islamic banking guidance.",
+      "Before you split profit, check the margin on what you sell with the profit margin calculator on [Shop Calculators](https://shopcalc.netlify.app/). A partner who died leaves a share that passes to heirs: see the [Islamic inheritance calculator](/islamic-inheritance-calculator/), and for Zakat on business stock use the [Zakat calculator](/zakat-calculator/)."
+    ] }
+  ]
+}

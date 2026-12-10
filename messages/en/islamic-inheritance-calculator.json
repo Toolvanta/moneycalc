@@ -1,0 +1,39 @@
+{
+  "title": "Islamic Inheritance Calculator (Mirath) - Money Planner",
+  "description": "See each heir's Islamic inheritance share as a fraction, percent and rupee amount, with the rule that applies. Free, private, runs in your browser.",
+  "h1": "Islamic Inheritance Calculator",
+  "intro": "Enter the estate and the surviving relatives to see each heir's share. Every share shows its fraction and the rule behind it. It is arithmetic help to discuss with a scholar, not a fatwa.",
+  "steps": [
+    { "title": "Enter the estate and deduct debts and bequests", "text": "Type the value of everything the deceased owned, then funeral costs, debts and any bequest. Debts come first and the bequest is capped at one third of what remains." },
+    { "title": "Tick the heirs and counts", "text": "Choose whether the deceased was a man or a woman, then tick the spouse, parents and grandparents who are alive and enter how many sons, daughters, brothers and sisters survive." },
+    { "title": "Read the shares table", "text": "Each heir shows a fraction, a percent, the rupee amount per person and the rule that applied, including who is blocked and why. Aul and radd steps are listed when they happen." },
+    { "title": "Print it for the family meeting", "text": "Print the table or copy the text to share with the family and the scholar you consult. Add a house, a plot or gold in the asset list to see each person's part of it." }
+  ],
+  "faqs": [
+    { "q": "What share does a daughter get?", "a": "When there is no son, one daughter receives 1/2 and two or more daughters share 2/3, as stated in Surah An-Nisa, verse 11. When there is a son, sons and daughters share what is left after the fixed shares, with a son receiving twice a daughter's portion." },
+    { "q": "Does a wife inherit if there are children?", "a": "Yes. A wife receives 1/8 when the deceased husband left children or a son's children, and 1/4 when he left none (Surah An-Nisa, verse 12). Two to four wives share that same fraction equally." },
+    { "q": "What are aul and radd?", "a": "Aul applies when the fixed shares add up to more than the whole estate: every share is reduced in proportion. Radd applies when something is left over and there is no residuary heir: in the Hanafi school it returns to the sharers other than the spouse, in proportion to their shares. The calculator lists these steps when they occur." },
+    { "q": "Can I leave more than a third in a will?", "a": "Classical texts, based on the hadith of Sa'd ibn Abi Waqqas, limit a bequest to non-heirs to one third of the estate after debts. A larger bequest generally needs the consent of the adult heirs. The calculator caps the bequest at one third and shows a warning; ask a scholar about your case." },
+    { "q": "Does this replace a succession certificate?", "a": "No. This page only does arithmetic. In Pakistan, legal heirs obtain a succession certificate or letter of administration through the civil courts, or a succession certificate through a NADRA succession facilitation unit where one operates. Banks and land offices ask for these documents, not for a calculator printout." }
+  ],
+  "about": [
+    { "h2": "How the shares are worked out" },
+    { "p": [
+      "The calculator follows the order taught in Hanafi texts such as al-Sirajiyyah. First come the sharers with fixed fractions named in the Quran: 1/2, 1/4, 1/8, 2/3, 1/3 and 1/6. Then the blocking rules (hajb) remove relatives who are excluded by a closer heir, for example a son blocks brothers and a father blocks the grandfather.",
+      "What is left after the fixed shares goes to the residuary heirs (asabah) in a fixed order: sons and daughters, then son's children, then the father, the paternal grandfather, full brothers and sisters, and paternal half brothers and sisters. Where men and women of the same class inherit together, a man receives twice a woman's portion.",
+      "Two special cases are handled. In the Umariyyatan cases (a spouse with both parents and no children) the mother receives one third of what remains after the spouse. When shares exceed the whole, aul reduces them in proportion; when something is left and no residuary heir exists, radd returns it to the sharers other than the spouse."
+    ] },
+    { "h3": "What is outside this calculator" },
+    { "list": [
+      "Schools other than Hanafi: shown as not yet verified and not available.",
+      "Distant relatives such as nephews, uncles and cousins, and the distant kindred (dhawu al-arham): when they would inherit, the page says the case needs a scholar instead of showing a number.",
+      "A missing person, an unborn child, a convert, or heirs who died at the same time: ask a scholar.",
+      "Where only the spouse survives, the treatment of the remainder differs by case, so no figure is shown."
+    ] },
+    { "h3": "Sources and status" },
+    { "p": [
+      "Shares: Surah An-Nisa, verses 11, 12 and 176, as explained in Hanafi texts. Bequest limit: the hadith of Sa'd ibn Abi Waqqas in Sahih al-Bukhari. The rule set and every test case are waiting for review by a mufti or a recognised Darul Ifta, and the page says so until that review is done.",
+      "Gold in the estate can be weighed with the [gold price per tola calculator](/gold-price-per-tola-calculator/). For Zakat that was due before the death, see the [Zakat calculator](/zakat-calculator/)."
+    ] }
+  ]
+}

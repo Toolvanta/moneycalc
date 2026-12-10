@@ -1,0 +1,32 @@
+{
+  "title": "Electricity Bill Calculator Pakistan - Money Planner",
+  "description": "Estimate your LESCO, IESCO or K-Electric bill from units used, with slab charges, taxes and a full breakdown. Free, private and runs in your browser.",
+  "h1": "Electricity Bill Calculator for Pakistan",
+  "intro": "Enter your units and distribution company to see an estimated bill line by line. It shows how close you are to the next slab and what that would cost. Tariffs come from a dated data file you can check.",
+  "steps": [
+    { "title": "Pick your company and consumer type", "text": "Choose LESCO, IESCO, K-Electric or your own DISCO, and whether you are a protected, non-protected or commercial consumer, as printed on your bill." },
+    { "title": "Enter units or meter readings", "text": "Type the units used this month, or last month's and this month's meter readings. Urdu digits work too. Copy the slab rates and other lines from your bill if no verified tariff is listed." },
+    { "title": "Read the breakdown and the next-slab warning", "text": "Each slab, fuel adjustment, duty, fee and tax line is shown like a printed bill, with the cost per unit and how many more units would move you into the next slab." },
+    { "title": "Copy or print it", "text": "Copy the estimate as text, send it on WhatsApp, download a CSV or print it. A share link carries your inputs so someone else sees the same estimate." }
+  ],
+  "faqs": [
+    { "q": "Why is my bill higher than the estimate?", "a": "A real bill can include lines this estimate does not have: arrears, a late payment surcharge, a different fuel price adjustment for the reference month, income tax for some consumers, or a changed sanctioned load. Compare the lines one by one with the back of your bill and add any missing line in the rates section." },
+    { "q": "What is a protected consumer?", "a": "Protected consumers are residential users whose monthly use has stayed under a limit set by NEPRA and the government for a run of months, and who get lower slab rates. The exact limit and the number of months can change with each notification, so check the current rule on your bill or the NEPRA website. The six-month history section lets you test your own readings against the limit you enter." },
+    { "q": "What is fuel price adjustment?", "a": "Fuel price adjustment (FPA) is a per-unit charge or credit that passes the difference between the fuel cost assumed in the tariff and the actual fuel cost of an earlier month on to consumers. NEPRA decides it month by month, so the amount on this month's bill can be different from last month. Enter the per-unit figure printed on your bill." },
+    { "q": "How many units move me to the next slab?", "a": "The result shows the units left before your total crosses the upper limit of your current slab and roughly how much the bill would rise if it did. With a single-slab schedule, crossing the limit can raise the rate on every unit, not only the extra ones, so the jump can be large." },
+    { "q": "Which month's tariff is used?", "a": "The estimate uses whatever rates are in the table: a verified tariff from the site's data file with its notification and last checked date, or the rates you copied from your bill. No company tariff has been verified on this site yet, so for now use the figures on your latest bill for the month you are estimating." }
+  ],
+  "about": [
+    { "h2": "How the estimate is worked out" },
+    { "p": [
+      "The energy charge depends on the slab method. With a telescopic schedule, the first slab's units are charged at the first rate, the next slab's units at the second rate, and so on. With a single-slab schedule, all units are charged at the rate of the slab your monthly total falls in.",
+      "After the energy charge come the fixed charge, per-unit lines such as the fuel price adjustment and the quarterly tariff adjustment, electricity duty as a percent of the energy charge, fixed fees such as the TV fee, and sales tax as a percent of the energy charge plus the fixed charge and per-unit lines. Bills differ in the order and base of these lines, so check yours and switch off any line that does not appear on it."
+    ] },
+    { "h3": "Where the rates come from" },
+    { "p": [
+      "Slab limits, rates, fixed charges, adjustments and taxes are set in the NEPRA tariff determination and each distribution company's schedule of tariff, and they change through the year. This site only lists a company's tariff after it has been checked against the official notification, with the notification reference and the date checked shown here. Until then, type the rates printed on your own bill.",
+      "Readings and results stay in your browser. Your last company, consumer type, rates and the six-month history are saved on this device only, and Reset clears them.",
+      "To fit the bill into the month, add it to the [monthly household budget planner](/monthly-household-budget-planner/). To see how prices have moved over the years, try the [Pakistan inflation calculator](/inflation-impact-calculator-pkr/)."
+    ] }
+  ]
+}

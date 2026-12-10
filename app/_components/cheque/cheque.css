@@ -1,0 +1,50 @@
+/* Cheque amount in words: Urdu line and the cheque-style preview. */
+.cq-urdu {
+  margin: 8px 0 0;
+  font-family: var(--font-urdu, "Noto Nastaliq Urdu", "Jameel Noori Nastaleeq", "Urdu Typesetting", serif);
+  font-size: 1.35rem;
+  line-height: 2;
+  text-align: start;
+}
+.cq-cheque {
+  position: relative;
+  margin-top: 8px;
+  padding: 16px;
+  min-height: 200px;
+  border: 1px solid var(--tk-border);
+  border-radius: 8px;
+  background: repeating-linear-gradient(0deg, transparent 0 31px, color-mix(in srgb, var(--tk-border) 60%, transparent) 31px 32px);
+  font-variant-numeric: tabular-nums;
+}
+.cq-date {
+  text-align: end;
+  letter-spacing: 0.15em;
+  font-weight: 600;
+}
+.cq-line {
+  margin-top: 16px;
+  border-bottom: 1px solid var(--tk-muted);
+  min-height: 1.6em;
+}
+.cq-k {
+  color: var(--tk-muted);
+  font-size: 0.85rem;
+  margin-inline-end: 8px;
+}
+.cq-box {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 4px 12px;
+  border: 2px solid var(--tk-text, currentColor);
+  font-weight: 600;
+}
+.cq-hint {
+  margin: 8px 0 0;
+  font-size: 0.8rem;
+  color: var(--tk-muted);
+}
+@media print {
+  .cq-hint {
+    display: none;
+  }
+}
