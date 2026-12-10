@@ -30,18 +30,33 @@ function subscribe(key: string, cb: () => void) {
 }
 
 /**
+ * One-time move of saved data from an old localStorage key to a new one. Runs only when the new key is
+ * empty; the old key is removed afterwards. Safe to call on every load and on the server (no-op there).
+ */
+export function migrateStorageKey(oldKey: string, newKey: string): void {
+  if (typeof window === "undefined") return;
+  if (safeStorage.get(newKey) !== null) return;
+  const old = safeStorage.get(oldKey);
+  if (old === null) return;
+  safeStorage.set(newKey, old);
+  safeStorage.remove(oldKey);
+}
+
+/**
  * Persists string form inputs in localStorage and syncs non-default values to the URL query string
  * so `ShareLinkButton` shares exact inputs without snapping empty drafts back while typing.
  */
 export function useToolParams<T extends Record<string, string>>(
   storageKey: string,
   defaults: T,
+  legacyKey?: string,
 ): [T, (patch: Partial<T> | ((prev: T) => T)) => void, () => void] {
   const defaultsRef = useRef(defaults);
 
   const subscribeKey = useCallback((cb: () => void) => subscribe(storageKey, cb), [storageKey]);
 
   const getSnapshot = useCallback((): T => {
+    if (legacyKey) migrateStorageKey(legacyKey, storageKey);
     const rawStorage = safeStorage.get(storageKey);
     const search = typeof window === "undefined" ? "" : window.location.search;
     const isDirty = dirtyKeys.has(storageKey);
@@ -81,7 +96,7 @@ export function useToolParams<T extends Record<string, string>>(
 
     cache.set(storageKey, { raw: cacheKey, value: merged });
     return merged;
-  }, [storageKey]);
+  }, [storageKey, legacyKey]);
 
   const getServerSnapshot = useCallback((): T => defaultsRef.current, []);
 

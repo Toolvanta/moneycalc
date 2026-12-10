@@ -1,0 +1,39 @@
+{
+  "title": "Gold Price per Tola Calculator - Money Planner",
+  "description": "Convert tola, masha and ratti to grams and back, and estimate gold value from a rate per tola or per 10 grams. Free, private and runs in your browser.",
+  "h1": "Gold Price per Tola Calculator",
+  "intro": "Convert between tola, masha, ratti, grams and troy ounces. Enter today's rate to estimate value. Making charges and taxes are not included.",
+  "steps": [
+    { "title": "Enter the weight", "text": "Type the weight from the jeweller's slip or your scale. Tola is selected first; switch to grams, masha or ratti if your slip uses them." },
+    { "title": "Pick the units", "text": "Choose the unit you have and the unit you want. The table under the result shows the same weight in every unit, plus the tola, masha and ratti breakdown." },
+    { "title": "Add a rate per tola or per 10 grams", "text": "Type the 24K rate your jeweller quotes, then pick the karat of your piece. Add making charges and the resale deduction if you want buy and sell figures." },
+    { "title": "Read the value and breakdown", "text": "See the metal value, the buy value with making charges and the sell value after deduction. Save pieces to your jewellery list to total them or send them to the Zakat calculator." }
+  ],
+  "faqs": [
+    { "q": "How many grams in a tola?", "a": "One tola is 11.6638038 grams. It is 180 grains, the weight fixed for the tola in British India, and it is still the unit Pakistani jewellers use." },
+    { "q": "How many masha in a tola?", "a": "A tola has 12 masha, and a masha has 8 ratti, so a tola has 96 ratti. One masha is about 0.972 grams and one ratti about 0.1215 grams." },
+    { "q": "Why do jewellers quote per 10 grams?", "a": "Many markets and newspapers print the gold rate both per tola and per 10 grams, because grams are the international unit. The calculator accepts either: per 10 grams divides the weight by 10, per tola divides it by 11.6638." },
+    { "q": "Does the value include making charges?", "a": "The metal value does not. Enter making charges per tola or as a percent to see the buy value, and enter the jeweller's resale deduction to see what you would get back. Sales tax and other charges are not included." }
+  ],
+  "about": [
+    { "h2": "How the value is worked out" },
+    { "p": [
+      "Gold rates are quoted for pure 24K gold. A 22K piece is 22 parts gold out of 24, so the calculator multiplies by 22/24. The full formula is grams / 11.6638 x rate per tola x karat / 24, or grams / 10 x rate per 10 grams x karat / 24.",
+      "Silver uses the same units and is valued as fine silver at the rate you type."
+    ] },
+    { "table": {
+      "head": ["Karat", "Pure gold share", "Value of 1 tola at a 24K rate of R"],
+      "rows": [
+        ["24K", "24/24 (100%)", "R"],
+        ["22K", "22/24 (about 91.7%)", "0.9167 x R"],
+        ["21K", "21/24 (87.5%)", "0.875 x R"],
+        ["18K", "18/24 (75%)", "0.75 x R"]
+      ]
+    } },
+    { "h3": "Rates and saving" },
+    { "p": [
+      "The site bundles no gold or silver prices. The last rate you type is remembered in this browser with its date, so the page can remind you when you entered it.",
+      "Your jewellery list is saved on this device only. Open the [Zakat calculator](/zakat-calculator/) and press Import to use it there, or see how prices moved over the years with the [inflation calculator](/inflation-impact-calculator-pkr/)."
+    ] }
+  ]
+}

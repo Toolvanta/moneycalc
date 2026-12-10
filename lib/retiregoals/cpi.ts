@@ -17,8 +17,8 @@ export type CpiSeriesMeta = {
 /**
  * Bundled historical annual Consumer Price Index (CPI) series.
  * - Pakistan (PK): Derived continuously from World Bank `FP.CPI.TOTL` (2010 = 100) and
- *   `FP.CPI.TOTL.ZG` (annual CPI inflation %, IMF IFS / PBS) — CC BY 4.0.
- * - United States (US): BLS CPI-U All Urban Consumers (1982–84 = 100, annual average) — Public Domain.
+ *   `FP.CPI.TOTL.ZG` (annual CPI inflation %, IMF IFS / PBS), CC BY 4.0.
+ * - United States (US): BLS CPI-U All Urban Consumers (1982-84 = 100, annual average), public domain.
  */
 export const CPI_DATASETS: Record<CpiCountry, CpiSeriesMeta> = {
   PK: {
@@ -74,7 +74,7 @@ export const CPI_DATASETS: Record<CpiCountry, CpiSeriesMeta> = {
     code: "US",
     name: "United States (USD)",
     currencySymbol: "$",
-    baseLabel: "1982–84 = 100",
+    baseLabel: "1982-84 = 100",
     source: "U.S. Bureau of Labor Statistics (CPI-U Annual Average)",
     sourceUrl: "https://www.bls.gov/cpi/",
     license: "Public Domain",
@@ -185,7 +185,7 @@ export function cpiConvert(
   if (fromIndex === undefined || toIndex === undefined) {
     return {
       ok: false,
-      error: `Years must be within available ${meta.name} CPI data (${meta.minYear}–${meta.maxYear}).`,
+      error: `Years must be within available ${meta.name} CPI data (${meta.minYear} to ${meta.maxYear}).`,
       minYear: meta.minYear,
       maxYear: meta.maxYear,
     };
@@ -231,3 +231,14 @@ export function cpiConvert(
     meta,
   };
 }
+
+/**
+ * When the bundled CPI values were last compared with their sources. Annual series only: no dated,
+ * licensed monthly Pakistan Bureau of Statistics series is bundled, so the tool stays annual.
+ */
+export const CPI_DATA_STATUS = {
+  lastChecked: "2026-12-10",
+  pkSource: "World Bank World Development Indicators, FP.CPI.TOTL (2010 = 100), CC BY 4.0",
+  usSource: "U.S. Bureau of Labor Statistics, CPI-U annual average (1982-84 = 100), public domain",
+  nextUpdate: "Expected with the next annual World Bank WDI update, when the latest year is added",
+} as const;

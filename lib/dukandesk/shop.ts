@@ -489,6 +489,10 @@ export type RichSplitOutput = {
   transfers: Transfer[];
   totalSpentBase: number;
   errors: string[];
+  /** [payer][consumer] in base currency: who paid for whom. */
+  matrixBase: number[][];
+  /** Base-currency total of each input expense (0 when the expense was skipped for an error). */
+  expenseTotalsBase: number[];
 };
 
 /**
@@ -503,6 +507,16 @@ export function computeRichBalances(
   const paidCents = new Array<number>(peopleCount).fill(0);
   const shareCents = new Array<number>(peopleCount).fill(0);
   const errors: string[] = [];
+  // matrixCents[payer][consumer]: how much of what the payer paid was consumed by each person.
+  const matrixCents = Array.from({ length: peopleCount }, () => new Array<number>(peopleCount).fill(0));
+  const expenseTotalsCents = new Array<number>(expenses.length).fill(0);
+  const addShares = (expenseIdx: number, payer: number, alloc: number[]) => {
+    for (let p = 0; p < peopleCount; p++) {
+      shareCents[p] += alloc[p];
+      matrixCents[payer][p] += alloc[p];
+      expenseTotalsCents[expenseIdx] += alloc[p];
+    }
+  };
 
   for (let idx = 0; idx < expenses.length; idx++) {
     const e = expenses[idx];
@@ -575,9 +589,11 @@ export function computeRichBalances(
           : new Array<number>(peopleCount).fill(0);
 
       paidCents[e.payer] += totalCents;
-      for (let p = 0; p < peopleCount; p++) {
-        shareCents[p] += subtotalPerPerson[p] + extraAlloc[p];
-      }
+      addShares(
+        idx,
+        e.payer,
+        subtotalPerPerson.map((c, p) => c + extraAlloc[p]),
+      );
       continue;
     }
 
@@ -597,7 +613,7 @@ export function computeRichBalances(
       const weights = new Array<number>(peopleCount).fill(0).map((_, p) => (validAmong.includes(p) ? 1 : 0));
       const alloc = allocateCentsByWeights(totalCents, weights);
       paidCents[e.payer] += totalCents;
-      for (let p = 0; p < peopleCount; p++) shareCents[p] += alloc[p];
+      addShares(idx, e.payer, alloc);
     } else if (e.splitType === "shares") {
       const weights = new Array<number>(peopleCount).fill(0).map((_, p) => Math.max(0, e.shares?.[p] ?? 0));
       const sumW = weights.reduce((a, b) => a + b, 0);
@@ -607,7 +623,7 @@ export function computeRichBalances(
       }
       const alloc = allocateCentsByWeights(totalCents, weights);
       paidCents[e.payer] += totalCents;
-      for (let p = 0; p < peopleCount; p++) shareCents[p] += alloc[p];
+      addShares(idx, e.payer, alloc);
     } else if (e.splitType === "percent") {
       const pcts = new Array<number>(peopleCount).fill(0).map((_, p) => e.percents?.[p] ?? 0);
       if (pcts.some((v) => v < 0 || !Number.isFinite(v))) {
@@ -621,7 +637,7 @@ export function computeRichBalances(
       }
       const alloc = allocateCentsByWeights(totalCents, pcts);
       paidCents[e.payer] += totalCents;
-      for (let p = 0; p < peopleCount; p++) shareCents[p] += alloc[p];
+      addShares(idx, e.payer, alloc);
     } else if (e.splitType === "exact") {
       const exactVals = new Array<number>(peopleCount).fill(0).map((_, p) => e.exactAmounts?.[p] ?? 0);
       if (exactVals.some((v) => v < 0 || !Number.isFinite(v))) {
@@ -636,7 +652,7 @@ export function computeRichBalances(
       const exactCentsWeights = exactVals.map((v) => Math.round(v * fx * 100));
       const alloc = allocateCentsByWeights(totalCents, exactCentsWeights);
       paidCents[e.payer] += totalCents;
-      for (let p = 0; p < peopleCount; p++) shareCents[p] += alloc[p];
+      addShares(idx, e.payer, alloc);
     }
   }
 
@@ -661,6 +677,8 @@ export function computeRichBalances(
     transfers,
     totalSpentBase: paidCents.reduce((a, b) => a + b, 0) / 100,
     errors,
+    matrixBase: matrixCents.map((row) => row.map((c) => c / 100)),
+    expenseTotalsBase: expenseTotalsCents.map((c) => c / 100),
   };
 }
 
@@ -697,6 +715,8 @@ export function formatWhatsAppSummary(opts: {
   totalSpent: number;
   transfers: Transfer[];
   settledCount?: number;
+  /** Raast ID or IBAN per person (same order as people); shown next to the person who receives money. */
+  payIds?: (string | undefined)[];
 }): string {
   const lines: string[] = [];
   lines.push(`*${opts.groupName || "Group Expense Split"}* (${opts.currency})`);
@@ -707,13 +727,16 @@ export function formatWhatsAppSummary(opts: {
   }
   lines.push("");
   if (opts.transfers.length === 0) {
-    lines.push("Everyone is settled up!");
+    lines.push("Everyone is settled up.");
   } else {
     lines.push("*To settle up:*");
     for (const t of opts.transfers) {
       const from = opts.people[t.from] ?? `Person ${t.from + 1}`;
       const to = opts.people[t.to] ?? `Person ${t.to + 1}`;
-      lines.push(`• ${from} pays ${to}: ${opts.currency} ${round2(t.amount).toLocaleString("en-US", { maximumFractionDigits: 2 })}`);
+      const payId = opts.payIds?.[t.to]?.trim();
+      lines.push(
+        `- ${from} pays ${to}: ${opts.currency} ${round2(t.amount).toLocaleString("en-US", { maximumFractionDigits: 2 })}${payId ? ` (send to ${payId})` : ""}`,
+      );
     }
   }
   return lines.join("\n");

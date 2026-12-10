@@ -37,7 +37,7 @@ test("cpiConvert rejects out-of-range years and negative amounts", () => {
   const oob = cpiConvert("PK", 1000, 1980, 2024);
   assert.equal(oob.ok, false);
   if (!oob.ok) {
-    assert.match(oob.error, /1990–2024/);
+    assert.match(oob.error, /1990 to 2024/);
   }
 
   const neg = cpiConvert("US", -50, 2010, 2020);

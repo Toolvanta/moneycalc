@@ -224,3 +224,42 @@
     min-height: 44px;
   }
 }
+
+.rg-sentence {
+  margin: 0;
+  font-family: var(--tk-display);
+  font-size: 1.2rem;
+  line-height: 1.4;
+}
+
+.rg-timeline {
+  display: grid;
+  gap: 8px;
+}
+.rg-timeline-row {
+  display: grid;
+  grid-template-columns: minmax(96px, 30%) 1fr;
+  gap: 8px;
+  align-items: center;
+  font-size: 0.92rem;
+}
+.rg-timeline-track {
+  position: relative;
+  height: 14px;
+  border-radius: 7px;
+  background: var(--tk-border);
+}
+.rg-timeline-bar {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  border-radius: 7px;
+  background: var(--tk-brand);
+}
+.rg-lazy > summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.rg-lazy[open] > summary {
+  margin-bottom: 12px;
+}
