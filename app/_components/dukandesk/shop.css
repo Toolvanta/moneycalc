@@ -1,0 +1,280 @@
+/* Tool-local helpers built exclusively on #shared/ui CSS tokens (§6.3 layout-agnostic). */
+
+.ss-stack {
+  display: grid;
+  gap: 20px;
+}
+
+.ss-panel {
+  padding: 18px;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface-2);
+}
+
+.ss-panel.is-highlight {
+  border-color: var(--tk-brand);
+  background: var(--tk-brand-soft);
+}
+
+.ss-panel-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.ss-panel-title {
+  margin: 0;
+  font-family: var(--tk-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.ss-chip-bar {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 12px 0;
+}
+
+.ss-chip-btn {
+  min-height: 44px;
+  padding: 8px 14px;
+  border: 1px solid var(--tk-border);
+  border-radius: 999px;
+  background: var(--tk-surface);
+  color: var(--tk-text);
+  font: inherit;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: border-color 0.15s, background 0.15s;
+}
+
+.ss-chip-btn:hover {
+  border-color: var(--tk-brand);
+  background: var(--tk-brand-soft);
+}
+
+.ss-chip-btn[aria-pressed="true"] {
+  border-color: var(--tk-ink);
+  background: var(--tk-ink);
+  color: var(--tk-brand);
+}
+
+.ss-row-inline {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+  gap: 14px;
+  align-items: end;
+}
+
+.ss-two-col {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+@media (min-width: 780px) {
+  .ss-two-col {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.ss-note {
+  margin: 8px 0 0;
+  color: var(--tk-muted);
+  font-size: 13px;
+}
+
+.ss-notice {
+  padding: 12px 14px;
+  border: 1px solid var(--tk-border);
+  border-left: 4px solid var(--tk-brand);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-brand-soft);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ss-warning {
+  padding: 12px 14px;
+  border: 1px solid var(--tk-danger);
+  border-left: 4px solid var(--tk-danger);
+  border-radius: var(--tk-radius-sm);
+  background: color-mix(in srgb, var(--tk-danger) 8%, var(--tk-surface));
+  color: var(--tk-danger);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.ss-success {
+  padding: 12px 14px;
+  border: 1px solid var(--tk-success);
+  border-left: 4px solid var(--tk-success);
+  border-radius: var(--tk-radius-sm);
+  background: color-mix(in srgb, var(--tk-success) 10%, var(--tk-surface));
+  color: var(--tk-success);
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.ss-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 3px 10px;
+  border: 1px solid var(--tk-border);
+  border-radius: 999px;
+  background: var(--tk-surface);
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.ss-badge.is-good {
+  border-color: var(--tk-success);
+  color: var(--tk-success);
+}
+
+.ss-badge.is-bad {
+  border-color: var(--tk-danger);
+  color: var(--tk-danger);
+}
+
+.ss-badge.is-accent {
+  border-color: var(--tk-brand);
+  background: var(--tk-brand-soft);
+}
+
+.ss-fieldset {
+  margin: 0;
+  padding: 16px;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface-2);
+}
+
+.ss-fieldset legend {
+  padding: 0 8px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.ss-check-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 8px;
+}
+
+.ss-check-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 44px;
+  padding: 6px 12px;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface);
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ss-check-pill input {
+  width: 18px;
+  height: 18px;
+  accent-color: var(--tk-ink);
+}
+
+.ss-stepper {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+}
+
+.ss-step-btn {
+  min-width: 44px;
+  min-height: 48px;
+  padding: 0 12px;
+  border: 2px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface);
+  color: var(--tk-text);
+  font: inherit;
+  font-size: 18px;
+  font-weight: 800;
+  cursor: pointer;
+}
+
+.ss-step-btn:hover {
+  border-color: var(--tk-brand);
+  background: var(--tk-brand-soft);
+}
+
+.ss-cash-row {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 10px;
+  padding: 12px;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface);
+  align-items: end;
+}
+
+@media (min-width: 640px) {
+  .ss-cash-row {
+    grid-template-columns: minmax(110px, 140px) minmax(170px, 1fr) minmax(120px, 140px) auto;
+  }
+}
+
+.ss-kiosk .tk-result.is-main dd {
+  font-size: clamp(2rem, 5vw, 3rem);
+}
+
+.ss-kiosk .ss-denom-label {
+  font-size: 1.35rem;
+}
+
+.ss-denom-label {
+  font-family: var(--tk-display);
+  font-size: 1.05rem;
+  font-weight: 800;
+}
+
+.ss-words-box {
+  padding: 14px 16px;
+  border: 1px solid var(--tk-border);
+  border-radius: var(--tk-radius-sm);
+  background: var(--tk-surface);
+}
+
+.ss-words-text {
+  margin: 4px 0 0;
+  font-weight: 700;
+  font-size: 1.05rem;
+}
+
+.ss-print-only {
+  display: none;
+}
+
+@media print {
+  .ss-no-print {
+    display: none !important;
+  }
+  .ss-print-only {
+    display: block !important;
+  }
+  .ss-panel,
+  .ss-fieldset {
+    border-color: var(--tk-border);
+    background: var(--tk-surface);
+  }
+}
